@@ -1,4 +1,3 @@
-Welcome to the Flexigraph wiki!
 # Cahier des charges
 ## But du projet
 Le but de ce projet de traitement d'images est de supprimer les carreaux d'une feuille quadrillée en conservant le texte.
